@@ -26,7 +26,7 @@ pipeline {
 
     post {
         success {
-            echo "App is deployed successfully! Visit http://<agent-ip>:5000"
+            echo "App is deployed successfully! Visit http://172.18.224.32:5000"
         }
         failure {
             echo "Build/Deploy failed!"
